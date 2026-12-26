@@ -14,7 +14,7 @@ jobs:
         with:
           node-version: 22
       - name: Typecheck
-        run: npx -y esbuild bin/*.ts lib/*.ts --outdir=/tmp/typecheck --log-level=warning
+        run: npx -y esbuild bin/*.ts lib/*.ts lib/templates/*.ts --outdir=/tmp/fridascript-tc --log-level=warning
       - name: Test
         run: |
           if find test -name '*.test.ts' | grep -q .; then
