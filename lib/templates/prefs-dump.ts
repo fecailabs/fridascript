@@ -1,4 +1,4 @@
-import { configHeader, type FridaConfig } from "../config.ts";
+import { configHeader } from "../config.ts";
 import type { TemplateOutput } from "../registry.ts";
 
 const BODY = `
